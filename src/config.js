@@ -47,9 +47,11 @@ export const aboutData = {
     { emoji: "📍", text: "Mumbai, India" },
     { emoji: "🚀", text: "Currently Leveling Up in AI & The Future" },
   ],
-  bio: `I'm an AI & Data Science undergrad at Rizvi College of Engineering, Mumbai, I'm that guy who gets excited about how machines think.
+  bio: `I'm an AI & Data Science undergrad at Rizvi College of Engineering, Mumbai 
+— and honestly, I can't stop following what's happening in AI. It's the 
+one space that keeps me curious every single day.
 
-Started with a diploma in AI & ML, got my hands dirty with real client 
+Started with a diploma in AI & ML, got real client 
 work at Hertzsoft, and now I'm deep into prompt engineering, Claude AI, 
 and building things that actually solve problems — not just look good on a resume.
 
@@ -59,7 +61,6 @@ or chasing a football. Discipline off the field = discipline in the code.`,
     { emoji: "🏋️", label: "Gym" },
     { emoji: "🏊", label: "Swimming" },
     { emoji: "⚽", label: "Football" },
-    { emoji: "📱", label: "Digital Marketing" },
   ],
 };
 
@@ -137,15 +138,15 @@ export const projectsData = [
     comingSoon: false,
   },
   {
-    title: "Paarvedan Foundation Website",
+    title: "Paarvedan Foundation — Social Media Design",
     description:
-      "Real client. Real brief. Real output. Handled graphic design work for Paarvedan Foundation — an NGO with a mission worth designing for. Created carousel posts that were scroll-stopping, on-brand, and built to actually get seen.",
+      "Got to design carousel posts for Paarvedan Foundation during my internship — an NGO doing meaningful work. It taught me a lot about designing for a real client: sticking to their brand, working around feedback, and making sure the content actually lands with people.",
 
-    tags: ["Web Dev", "Graphic Design", "Internship"],
+    tags: ["Canva", "Graphic Design", "Internship"],
     links: [
       {
-        label: "Live Site ↗",
-        url: "https://paarvedanfoundation.org/",
+        label: "Work SS ↗",
+        url: "https://drive.google.com/file/d/1AOPs4O1Q0tGXKnExr83TCvvawREUcPxC/view?usp=drive_link",
       },
     ],
     comingSoon: false,
@@ -184,7 +185,7 @@ export const educationData = [
   {
     institution: "Shree Siddhivinayak English High School",
     degree: "SSC (10th Grade)",
-    duration: "June 2012 – March 2022",
+    duration: "March 2022",
     emoji: "🏫",
     current: false,
   },
